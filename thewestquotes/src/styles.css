@@ -1,0 +1,22 @@
+
+/* Simple utility-ish classes to replace Tailwind look */
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.card { background:#fff; border-radius:16px; box-shadow: 0 10px 24px rgba(0,0,0,0.06); padding:16px; }
+.grid { display:grid; gap: 16px; }
+.grid-3 { grid-template-columns: 1fr; }
+@media (min-width: 900px){ .grid-3 { grid-template-columns: 1fr 2fr; } }
+.row { display:flex; gap:8px; flex-wrap: wrap; }
+.btn { border:0; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600; }
+.btn-primary { background:#2563eb; color:#fff; }
+.btn-secondary { background:#e5e7eb; color:#111827; }
+.btn-success { background:#059669; color:#fff; }
+.input, .select, .textarea { width:100%; padding:10px 12px; border:1px solid #e5e7eb; border-radius:10px; font-size:14px; }
+.text-right { text-align:right; }
+.badge { background:#eef2ff; color:#3730a3; padding:2px 8px; border-radius:999px; font-size:12px; }
+.h1 { font-size:28px; font-weight:800; margin:0 0 6px; }
+.h2 { font-size:18px; font-weight:700; margin:12px 0 8px; }
+.small { font-size:12px; color:#6b7280; }
+.list { list-style:none; padding:0; margin:0; }
+.list li { border-bottom:1px solid #f0f2f5; padding:10px 0; display:flex; justify-content:space-between; align-items:center;}
+.total { background:#f8fafc; border-radius:12px; padding:12px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
